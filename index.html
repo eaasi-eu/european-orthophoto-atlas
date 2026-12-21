@@ -323,7 +323,7 @@ pat.append('line').attr('x1',0).attr('y1',0).attr('x2',0).attr('y2',7).style('st
 const proj=d3.geoAzimuthalEqualArea().rotate([-10,-52]);const path=d3.geoPath(proj);
 let feats=[],W=0,H=0,k=1;
 const lblVis=()=>gL.style('display',W*k<900?'none':null);
-const CTX=new Set(['643','398','504','732','012','788','434','818','760','368','422','376','275','400','268','051','031']);
+const CTX=new Set(['643','398','504','732','012','788','434','818','760','368','422','376','275','400']);
 const zoom=d3.zoom().scaleExtent([1,12]).on('zoom',e=>{k=e.transform.k;gRoot.attr('transform',e.transform);gL.selectAll('text').attr('font-size',11/k).style('stroke-width',3/k);lblVis()});
 svg.call(zoom);
 const FIT=[[-10,36],[31,36],[30,70],[-8,59],[5,71],[-24,63.5],[34.5,34.6],[-18.2,27.6]];
